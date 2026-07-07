@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phishing Awareness Training</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css"/>
+
+    <!-- AOS Animation -->
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+</head>
+
+<body class="bg-slate-950 text-white">
+
+<!-- ================= NAVBAR ================= -->
+
+<nav class="fixed top-0 left-0 w-full bg-slate-900/90 backdrop-blur-md shadow-lg z-50">
+
+<div class="max-w-7xl mx-auto flex justify-between items-center px-8 py-4">
+
+<h1 class="text-2xl font-bold text-cyan-400">
+
+🛡 Phishing Awareness
+
+</h1>
+
+<ul class="hidden md:flex gap-8 font-semibold">
+
+<li><a href="#home" class="hover:text-cyan-400">Home</a></li>
+
+<li><a href="#about" class="hover:text-cyan-400">About</a></li>
+
+<li><a href="#types" class="hover:text-cyan-400">Types</a></li>
+
+<li><a href="#tips" class="hover:text-cyan-400">Tips</a></li>
+
+<li><a href="#quiz" class="hover:text-cyan-400">Quiz</a></li>
+
+</ul>
+
+</div>
+
+</nav>
+
+<!-- ================= HERO ================= -->
+
+<section id="home"
+class="min-h-screen flex flex-col justify-center items-center text-center px-6">
+
+<h1 class="text-6xl font-extrabold text-cyan-400 mb-6"
+data-aos="fade-up">
+
+Think Before You Click
+
+</h1>
+
+<p class="max-w-3xl text-xl text-gray-300 mb-8"
+data-aos="fade-up"
+data-aos-delay="200">
+
+Learn how cybercriminals use phishing attacks to steal passwords,
+bank details and personal information—and how you can protect yourself.
+
+</p>
+
+<a href="#about"
+class="bg-cyan-500 hover:bg-cyan-400 px-8 py-4 rounded-xl text-lg font-bold transition">
+
+Start Learning
+
+</a>
+
+</section>
+
+<!-- ================= STATS ================= -->
+
+<section class="py-20 bg-slate-900">
+
+<div class="max-w-6xl mx-auto grid md:grid-cols-3 gap-10 text-center">
+
+<div>
+
+<h2 class="text-5xl font-bold text-cyan-400">3.4B</h2>
+
+<p class="text-gray-300 mt-2">
+Phishing Emails Sent Daily
+</p>
+
+</div>
+
+<div>
+
+<h2 class="text-5xl font-bold text-cyan-400">90%</h2>
+
+<p class="text-gray-300 mt-2">
+Cyber Attacks Begin with Email
+</p>
+
+</div>
+
+<div>
+
+<h2 class="text-5xl font-bold text-cyan-400">$17M</h2>
+
+<p class="text-gray-300 mt-2">
+Lost Every Day to Cybercrime
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= ABOUT ================= -->
+
+<section id="about"
+class="py-24 px-8 max-w-6xl mx-auto">
+
+<h2 class="text-4xl font-bold text-center text-cyan-400 mb-12">
+
+What is Phishing?
+
+</h2>
+
+<p class="text-lg text-gray-300 leading-9 text-center">
+
+Phishing is a cyber attack in which attackers pretend to be trusted
+organizations or individuals to trick victims into revealing sensitive
+information such as passwords, banking credentials, OTPs, or personal data.
+
+</p>
+
+</section>
+
+<!-- ================= TYPES ================= -->
+
+<section id="types"
+class="py-20 bg-slate-900">
+
+<h2 class="text-4xl font-bold text-center text-cyan-400 mb-14">
+
+Types of Phishing
+
+</h2>
+
+<div class="max-w-7xl mx-auto grid md:grid-cols-3 gap-8">
+
+<div class="bg-slate-800 rounded-xl p-8 hover:scale-105 transition">
+
+<h3 class="text-2xl font-bold mb-3 text-cyan-400">
+
+📧 Email Phishing
+
+</h3>
+
+<p>Fake emails impersonating trusted organizations.</p>
+
+</div>
+
+<div class="bg-slate-800 rounded-xl p-8 hover:scale-105 transition">
+
+<h3 class="text-2xl font-bold mb-3 text-cyan-400">
+
+🎯 Spear Phishing
+
+</h3>
+
+<p>Highly targeted phishing attacks aimed at specific people.</p>
+
+</div>
+
+<div class="bg-slate-800 rounded-xl p-8 hover:scale-105 transition">
+
+<h3 class="text-2xl font-bold mb-3 text-cyan-400">
+
+📱 Smishing
+
+</h3>
+
+<p>Fraudulent SMS messages asking you to click malicious links.</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- More sections will be added in Part 2 -->
+
+<!-- ================= EMAIL COMPARISON ================= -->
+
+<section class="py-20">
+
+<div class="max-w-7xl mx-auto px-6">
+
+<h2 class="text-4xl font-bold text-center text-cyan-400 mb-14">
+Recognizing Phishing Emails
+</h2>
+
+<div class="grid md:grid-cols-2 gap-8">
+
+<div class="bg-green-900 border border-green-500 rounded-xl p-8 shadow-lg">
+
+<h3 class="text-2xl font-bold mb-6 text-green-300">
+✅ Legitimate Email
+</h3>
+
+<ul class="space-y-4 list-disc list-inside">
+
+<li>Verified sender address</li>
+
+<li>Professional grammar and spelling</li>
+
+<li>No urgent threats</li>
+
+<li>Uses official company domain</li>
+
+<li>No suspicious attachments</li>
+
+<li>Secure HTTPS links</li>
+
+</ul>
+
+</div>
+
+<div class="bg-red-900 border border-red-500 rounded-xl p-8 shadow-lg">
+
+<h3 class="text-2xl font-bold mb-6 text-red-300">
+❌ Phishing Email
+</h3>
+
+<ul class="space-y-4 list-disc list-inside">
+
+<li>Unknown sender</li>
+
+<li>Urgent or threatening language</li>
+
+<li>Grammar mistakes</li>
+
+<li>Suspicious links</li>
+
+<li>Unexpected attachments</li>
+
+<li>Requests passwords or OTPs</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= WEBSITE COMPARISON ================= -->
+
+<section class="py-20 bg-slate-900">
+
+<div class="max-w-6xl mx-auto px-6">
+
+<h2 class="text-4xl font-bold text-center text-cyan-400 mb-12">
+Fake Website Detection
+</h2>
+
+<div class="grid md:grid-cols-2 gap-8">
+
+<div class="bg-slate-800 p-8 rounded-xl">
+
+<h3 class="text-green-400 text-2xl mb-5">
+✔ Genuine Website
+</h3>
+
+<p class="text-xl font-mono bg-black p-4 rounded">
+
+https://www.amazon.com
+
+</p>
+
+<ul class="mt-6 space-y-3">
+
+<li>✔ HTTPS</li>
+
+<li>✔ Correct spelling</li>
+
+<li>✔ Valid SSL certificate</li>
+
+<li>✔ Official domain</li>
+
+</ul>
+
+</div>
+
+<div class="bg-slate-800 p-8 rounded-xl">
+
+<h3 class="text-red-400 text-2xl mb-5">
+❌ Fake Website
+</h3>
+
+<p class="text-xl font-mono bg-black p-4 rounded">
+
+https://amaz0n-security-login.com
+
+</p>
+
+<ul class="mt-6 space-y-3">
+
+<li>❌ Misspelled domain</li>
+
+<li>❌ Extra words</li>
+
+<li>❌ Fake login page</li>
+
+<li>❌ Credential theft</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= SOCIAL ENGINEERING ================= -->
+
+<section class="py-24">
+
+<div class="max-w-7xl mx-auto px-6">
+
+<h2 class="text-4xl font-bold text-center text-cyan-400 mb-14">
+Social Engineering Tactics
+</h2>
+
+<div class="grid md:grid-cols-4 gap-8">
+
+<div class="bg-slate-800 rounded-xl p-8 text-center hover:scale-105 duration-300">
+
+<h3 class="text-2xl mb-3">😨</h3>
+
+<h4 class="font-bold text-cyan-300 mb-2">
+Fear
+</h4>
+
+<p>Your account will be suspended.</p>
+
+</div>
+
+<div class="bg-slate-800 rounded-xl p-8 text-center hover:scale-105 duration-300">
+
+<h3 class="text-2xl mb-3">⏰</h3>
+
+<h4 class="font-bold text-cyan-300 mb-2">
+Urgency
+</h4>
+
+<p>Act immediately!</p>
+
+</div>
+
+<div class="bg-slate-800 rounded-xl p-8 text-center hover:scale-105 duration-300">
+
+<h3 class="text-2xl mb-3">🎁</h3>
+
+<h4 class="font-bold text-cyan-300 mb-2">
+Rewards
+</h4>
+
+<p>You won a free iPhone.</p>
+
+</div>
+
+<div class="bg-slate-800 rounded-xl p-8 text-center hover:scale-105 duration-300">
+
+<h3 class="text-2xl mb-3">🤝</h3>
+
+<h4 class="font-bold text-cyan-300 mb-2">
+Trust
+</h4>
+
+<p>Pretending to be your bank or employer.</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= PREVENTION ================= -->
+
+<section id="tips" class="py-24 bg-slate-900">
+
+<div class="max-w-7xl mx-auto px-6">
+
+<h2 class="text-4xl font-bold text-center text-cyan-400 mb-14">
+
+Best Practices
+
+</h2>
+
+<div class="grid md:grid-cols-3 gap-8">
+
+<div class="bg-slate-800 p-8 rounded-xl">
+
+<h3 class="text-cyan-300 text-xl font-bold">
+🔐 Enable MFA
+</h3>
+
+</div>
+
+<div class="bg-slate-800 p-8 rounded-xl">
+
+<h3 class="text-cyan-300 text-xl font-bold">
+🔑 Use Strong Passwords
+</h3>
+
+</div>
+
+<div class="bg-slate-800 p-8 rounded-xl">
+
+<h3 class="text-cyan-300 text-xl font-bold">
+🛡 Keep Software Updated
+</h3>
+
+</div>
+
+<div class="bg-slate-800 p-8 rounded-xl">
+
+<h3 class="text-cyan-300 text-xl font-bold">
+🌐 Verify Website URLs
+</h3>
+
+</div>
+
+<div class="bg-slate-800 p-8 rounded-xl">
+
+<h3 class="text-cyan-300 text-xl font-bold">
+📧 Verify Email Sender
+</h3>
+
+</div>
+
+<div class="bg-slate-800 p-8 rounded-xl">
+
+<h3 class="text-cyan-300 text-xl font-bold">
+🚫 Never Share OTPs
+</h3>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= IF YOU CLICKED ================= -->
+
+<section class="py-20">
+
+<div class="max-w-6xl mx-auto px-6">
+
+<h2 class="text-4xl text-center font-bold text-cyan-400 mb-12">
+
+What To Do If You Clicked?
+
+</h2>
+
+<div class="bg-slate-800 rounded-xl p-10">
+
+<ol class="space-y-4 text-lg list-decimal list-inside">
+
+<li>Disconnect from the Internet.</li>
+
+<li>Change your passwords immediately.</li>
+
+<li>Enable Multi-Factor Authentication.</li>
+
+<li>Run a full antivirus scan.</li>
+
+<li>Notify your bank or IT department.</li>
+
+<li>Monitor your accounts for suspicious activity.</li>
+
+</ol>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= QUIZ ================= -->
+
+<section id="quiz" class="py-20 bg-slate-900">
+
+<div class="max-w-5xl mx-auto px-6">
+
+<h2 class="text-4xl font-bold text-center text-cyan-400 mb-12">
+
+📝 Phishing Awareness Quiz
+
+</h2>
+
+<div class="bg-slate-800 rounded-xl p-8">
+
+<div class="w-full bg-gray-700 rounded-full h-4 mb-8">
+
+<div id="progressBar"
+class="bg-cyan-400 h-4 rounded-full"
+style="width:0%"></div>
+
+</div>
+
+<h3 id="question"
+class="text-2xl font-bold mb-8"></h3>
+
+<div id="answers"
+class="space-y-4"></div>
+
+<button
+onclick="nextQuestion()"
+class="mt-8 bg-cyan-500 hover:bg-cyan-400 px-8 py-3 rounded-lg font-bold">
+
+Next
+
+</button>
+
+<h2
+id="score"
+class="text-center mt-8 text-3xl font-bold text-green-400">
+
+</h2>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= CERTIFICATE ================= -->
+
+<section
+id="certificate"
+class="hidden py-24">
+
+<div class="max-w-4xl mx-auto bg-slate-800 rounded-xl p-12 text-center border-4 border-cyan-400">
+
+<h1 class="text-5xl font-bold text-cyan-400">
+
+🏆 Certificate of Completion
+
+</h1>
+
+<p class="mt-8 text-xl">
+
+This certifies that
+
+</p>
+
+<h2 class="text-4xl font-bold mt-6">
+
+Raja Sabarinath
+
+</h2>
+
+<p class="mt-6">
+
+has successfully completed the
+
+</p>
+
+<h3 class="text-3xl font-bold text-cyan-400 mt-6">
+
+Phishing Awareness Training
+
+</h3>
+
+<p class="mt-8">
+
+CodeAlpha Cyber Security Internship
+
+</p>
+
+</div>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="bg-black py-10 text-center">
+
+<h3 class="text-2xl font-bold text-cyan-400">
+Created by Raja Sabarinath
+</h3>
+
+<p class="text-gray-400 mt-3">
+CodeAlpha Cyber Security Internship 2026
+</p>
+
+</footer>
+
+<!-- AOS JS -->
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+<script>
+AOS.init({
+    duration: 1000,
+    once: true
+});
+</script>
+
+<script src="script.js"></script>
+
+</body>
+</html>
